@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" role="img" aria-labelledby="ecommerceTitle">
+  <title id="ecommerceTitle">Digital Nexus E-commerce Database System Preview</title>
+  <defs>
+    <linearGradient id="eBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#17153b" />
+    </linearGradient>
+    <linearGradient id="eAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="380" fill="url(#eBg)" />
+  <circle cx="110" cy="70" r="130" fill="#38bdf8" opacity="0.12" />
+  <circle cx="540" cy="310" r="140" fill="#8b5cf6" opacity="0.15" />
+
+  <!-- Outer Frame -->
+  <rect x="44" y="42" width="552" height="296" rx="18" fill="#0b1120" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.12" />
+  <text x="72" y="76" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#f8fafc" letter-spacing="0.4">DIGITAL NEXUS // RELATIONAL SCHEMA</text>
+  <rect x="470" y="60" width="98" height="22" rx="11" fill="url(#eAccent)" opacity="0.2" stroke="#8b5cf6" stroke-opacity="0.5" />
+  <text x="519" y="75" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#c4b5fd">CRUD READY</text>
+
+  <!-- Connector Lines -->
+  <path d="M232 148 L308 148" stroke="#6366f1" stroke-width="2" stroke-dasharray="4 4" />
+  <path d="M232 256 L308 256" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 4" />
+  <path d="M402 186 L402 218" stroke="#8b5cf6" stroke-width="2" />
+  <path d="M150 186 L150 218" stroke="#38bdf8" stroke-width="2" />
+
+  <!-- Table 1: Customers -->
+  <rect x="72" y="106" width="160" height="80" rx="10" fill="#ffffff" fill-opacity="0.04" stroke="#38bdf8" stroke-opacity="0.45" />
+  <rect x="72" y="106" width="160" height="26" rx="10" fill="#38bdf8" fill-opacity="0.16" />
+  <text x="86" y="123" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#e0f2fe">CUSTOMERS</text>
+  <rect x="86" y="143" width="92" height="7" rx="3.5" fill="#ffffff" fill-opacity="0.2" />
+  <rect x="86" y="159" width="120" height="7" rx="3.5" fill="#ffffff" fill-opacity="0.12" />
+
+  <!-- Table 2: Orders -->
+  <rect x="72" y="218" width="160" height="80" rx="10" fill="#ffffff" fill-opacity="0.04" stroke="#8b5cf6" stroke-opacity="0.45" />
+  <rect x="72" y="218" width="160" height="26" rx="10" fill="#8b5cf6" fill-opacity="0.18" />
+  <text x="86" y="235" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#ede9fe">ORDERS</text>
+  <rect x="86" y="255" width="108" height="7" rx="3.5" fill="#ffffff" fill-opacity="0.2" />
+  <rect x="86" y="271" width="84" height="7" rx="3.5" fill="#ffffff" fill-opacity="0.12" />
+
+  <!-- Table 3: Products -->
+  <rect x="308" y="106" width="186" height="80" rx="10" fill="#ffffff" fill-opacity="0.04" stroke="#6366f1" stroke-opacity="0.45" />
+  <rect x="308" y="106" width="186" height="26" rx="10" fill="#6366f1" fill-opacity="0.18" />
+  <text x="322" y="123" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#e0e7ff">PRODUCTS</text>
+  <rect x="322" y="143" width="128" height="7" rx="3.5" fill="#ffffff" fill-opacity="0.2" />
+  <rect x="322" y="159" width="102" height="7" rx="3.5" fill="#ffffff" fill-opacity="0.12" />
+
+  <!-- Table 4: Categories -->
+  <rect x="308" y="218" width="186" height="80" rx="10" fill="#ffffff" fill-opacity="0.04" stroke="#38bdf8" stroke-opacity="0.45" />
+  <rect x="308" y="218" width="186" height="26" rx="10" fill="#38bdf8" fill-opacity="0.16" />
+  <text x="322" y="235" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#e0f2fe">CATEGORIES</text>
+  <rect x="322" y="255" width="110" height="7" rx="3.5" fill="#ffffff" fill-opacity="0.2" />
+  <rect x="322" y="271" width="140" height="7" rx="3.5" fill="#ffffff" fill-opacity="0.12" />
+
+  <!-- CRUD Pill Stack on Far Right -->
+  <rect x="514" y="114" width="58" height="28" rx="6" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-opacity="0.45" />
+  <text x="543" y="132" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#6ee7b7">CREATE</text>
+  <rect x="514" y="156" width="58" height="28" rx="6" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.45" />
+  <text x="543" y="174" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#7dd3fc">READ</text>
+  <rect x="514" y="198" width="58" height="28" rx="6" fill="#8b5cf6" fill-opacity="0.16" stroke="#8b5cf6" stroke-opacity="0.45" />
+  <text x="543" y="216" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#c4b5fd">UPDATE</text>
+  <rect x="514" y="240" width="58" height="28" rx="6" fill="#f43f5e" fill-opacity="0.16" stroke="#f43f5e" stroke-opacity="0.45" />
+  <text x="543" y="258" text-anchor="middle" font-family="monospace" font-size="10" font-weight="700" fill="#fda4af">DELETE</text>
+</svg>
+

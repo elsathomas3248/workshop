@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" role="img" aria-labelledby="vehicleTitle">
+  <title id="vehicleTitle">Smart Vehicle Care Assistant Preview</title>
+  <defs>
+    <linearGradient id="vBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="vAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="380" fill="url(#vBg)" />
+  <circle cx="540" cy="60" r="140" fill="#7c3aed" opacity="0.14" />
+  <circle cx="100" cy="340" r="120" fill="#3b82f6" opacity="0.14" />
+
+  <!-- Dashboard Mockup Card -->
+  <rect x="44" y="42" width="552" height="296" rx="18" fill="#0b1120" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.12" />
+  <!-- Top Window Bar -->
+  <circle cx="70" cy="66" r="5" fill="#f43f5e" opacity="0.8" />
+  <circle cx="88" cy="66" r="5" fill="#f59e0b" opacity="0.8" />
+  <circle cx="106" cy="66" r="5" fill="#10b981" opacity="0.8" />
+  <rect x="135" y="60" width="170" height="12" rx="6" fill="#ffffff" fill-opacity="0.08" />
+
+  <!-- Left Gauge Card (Vehicle Health) -->
+  <rect x="68" y="96" width="210" height="218" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
+  <circle cx="173" cy="182" r="54" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-width="10" />
+  <path d="M135 220 A54 54 0 1 1 215 215" fill="none" stroke="url(#vAccent)" stroke-width="10" stroke-linecap="round" />
+  <!-- Car Icon inside gauge -->
+  <path d="M153 185 L159 171 L187 171 L193 185 Z" fill="none" stroke="#e2e8f0" stroke-width="2" stroke-linejoin="round" />
+  <rect x="148" y="185" width="50" height="14" rx="4" fill="none" stroke="#e2e8f0" stroke-width="2" />
+  <circle cx="159" cy="201" r="4" fill="#38bdf8" />
+  <circle cx="187" cy="201" r="4" fill="#38bdf8" />
+  <text x="173" y="264" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">Vehicle Health Monitor</text>
+  <text x="173" y="284" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#94a3b8">Diagnostics &amp; Alerts</text>
+
+  <!-- Right Side Cards -->
+  <!-- Fuel Expense Card -->
+  <rect x="296" y="96" width="276" height="100" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
+  <text x="316" y="122" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">Fuel Expense Tracking</text>
+  <rect x="316" y="140" width="24" height="38" rx="4" fill="#6366f1" opacity="0.55" />
+  <rect x="350" y="152" width="24" height="26" rx="4" fill="#6366f1" opacity="0.7" />
+  <rect x="384" y="134" width="24" height="44" rx="4" fill="url(#vAccent)" />
+  <rect x="418" y="146" width="24" height="32" rx="4" fill="#6366f1" opacity="0.65" />
+  <rect x="452" y="138" width="24" height="40" rx="4" fill="#38bdf8" opacity="0.8" />
+  <rect x="486" y="150" width="24" height="28" rx="4" fill="#8b5cf6" opacity="0.65" />
+
+  <!-- Service & Reminders Card -->
+  <rect x="296" y="212" width="276" height="102" rx="14" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08" />
+  <text x="316" y="238" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">Service History &amp; Reminders</text>
+  <circle cx="324" cy="262" r="5" fill="#10b981" />
+  <rect x="338" y="257" width="145" height="9" rx="4.5" fill="#ffffff" fill-opacity="0.16" />
+  <circle cx="324" cy="288" r="5" fill="#8b5cf6" />
+  <rect x="338" y="283" width="185" height="9" rx="4.5" fill="#ffffff" fill-opacity="0.12" />
+</svg>
+

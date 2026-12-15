@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Elsa Thomas — B.Tech Information Technology student passionate about software development, databases, and building practical solutions."
+  />
+  <title>Elsa Thomas | B.Tech IT Student Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Skip link for keyboard accessibility -->
+  <a href="#home" class="skip-link">Skip to main content</a>
+
+  <!-- ==================== NAVIGATION BAR ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <!-- Personal Logo / Name (Editable) -->
+      <a href="#home" class="nav-brand" aria-label="Elsa Thomas Home">
+        <span class="brand-badge" aria-hidden="true">ET</span>
+        <span class="brand-name">Elsa Thomas</span>
+      </a>
+
+      <!-- Primary Navigation Links -->
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+          <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Theme Toggle & Mobile Hamburger Controls -->
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to light mode"
+          title="Toggle dark/light theme"
+        >
+          <!-- Sun icon (shown in dark mode) -->
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <!-- Moon icon (shown in light mode) -->
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero section" id="home">
+      <!-- Ambient Background Orbs & Grid -->
+      <div class="hero-bg" aria-hidden="true">
+        <div class="bg-orb orb-1"></div>
+        <div class="bg-orb orb-2"></div>
+        <div class="bg-grid"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Internships &amp; Placement Opportunities</span>
+          </div>
+
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-title">Elsa Thomas</h1>
+          <h2 class="hero-role gradient-text">B.Tech Information Technology Student</h2>
+
+          <p class="hero-description">
+            An aspiring IT professional passionate about technology, programming, and building practical solutions.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Projects</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+
+            <!-- Replace resume/resume.pdf with your own resume PDF -->
+            <a
+              href="resume/resume.pdf"
+              download="Elsa_Thomas_Resume.pdf"
+              class="btn btn-secondary"
+              id="download-resume-btn"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-highlights" aria-label="Core focus areas">
+            <span class="highlight-chip">Python &amp; C</span>
+            <span class="highlight-chip">Data Structures &amp; DBMS</span>
+            <span class="highlight-chip">Web &amp; SQL</span>
+          </div>
+
+          <!-- Social Profile Quick Links (Synced from SOCIAL_CONFIG in js/script.js) -->
+          <div class="hero-socials" aria-label="Social Media Profiles">
+            <a
+              href="https://github.com/elsathomas3248"
+              class="social-icon has-tooltip"
+              data-social-key="github"
+              data-tooltip="Visit GitHub Profile"
+              aria-label="GitHub Profile"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"></path>
+              </svg>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/elsa-thomas-a6037b337"
+              class="social-icon has-tooltip"
+              data-social-key="linkedin"
+              data-tooltip="Connect on LinkedIn"
+              aria-label="LinkedIn Profile"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path>
+              </svg>
+            </a>
+
+            <a
+              href="mailto:elsathomas3248@gmail.com"
+              class="social-icon has-tooltip"
+              data-social-key="email"
+              data-tooltip="Send Email"
+              aria-label="Send Email to Elsa Thomas"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Profile Visual (Replace assets/images/profile-placeholder.svg with your photo) -->
+        <div class="hero-visual reveal">
+          <div class="profile-frame glass-card">
+            <div class="profile-ring" aria-hidden="true"></div>
+            <img
+              src="assets/images/profile-placeholder.svg"
+              alt="Profile portrait placeholder for Elsa Thomas"
+              class="profile-image"
+              width="360"
+              height="360"
+            />
+            <div class="profile-caption">
+              <span class="caption-label">B.Tech IT</span>
+              <span class="caption-sub">Vishwajyoti College of Engineering &amp; Technology</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ME SECTION ==================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Introduction</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">
+            Combining strong computer science fundamentals with hands-on software and database development.
+          </p>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-bio glass-card reveal">
+            <h3>Building Reliable &amp; Practical Software</h3>
+            <p>
+              I am currently pursuing a Bachelor of Technology (B.Tech) in Information Technology at
+              <strong>Vishwajyoti College of Engineering and Technology</strong>. My academic journey has equipped
+              me with a solid foundation in programming, data structures, operating systems, and database management systems.
+            </p>
+            <p>
+              I enjoy turning real-world requirements into clean, well-structured software solutions—whether it is
+              designing normalized relational databases, organizing application workflows, or crafting intuitive web
+              interfaces. I am actively strengthening my problem-solving skills and seeking opportunities to apply
+              my knowledge in collaborative engineering environments.
+            </p>
+          </div>
+
+          <div class="about-cards">
+            <article class="info-card glass-card reveal">
+              <div class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <div class="info-body">
+                <h4>Education</h4>
+                <p>B.Tech in Information Technology at Vishwajyoti College of Engineering and Technology.</p>
+              </div>
+            </article>
+
+            <article class="info-card glass-card reveal">
+              <div class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div class="info-body">
+                <h4>Interests</h4>
+                <p>Software development, relational database systems, web technologies, and structured problem-solving.</p>
+              </div>
+            </article>
+
+            <article class="info-card glass-card reveal">
+              <div class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <circle cx="12" cy="12" r="6"></circle>
+                  <circle cx="12" cy="12" r="2"></circle>
+                </svg>
+              </div>
+              <div class="info-body">
+                <h4>Career Goals</h4>
+                <p>To contribute as a software or IT intern, gain industry experience, and build impactful, scalable applications.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TECHNICAL SKILLS SECTION ==================== -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Capabilities</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">
+            Core programming languages, foundational computer science subjects, and web/database technologies.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Category 1: Programming Languages -->
+          <article class="skill-category glass-card reveal">
+            <div class="category-header">
+              <div class="category-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                  <path d="M8 10l3 2-3 2"></path>
+                  <line x1="13" y1="14" x2="16" y2="14"></line>
+                </svg>
+              </div>
+              <div>
+                <h3>Programming Languages</h3>
+                <p class="category-note">Core problem-solving &amp; logic</p>
+              </div>
+            </div>
+
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-badge-dot" aria-hidden="true"></span>
+                  <span class="skill-name">Python</span>
+                  <span class="skill-tag">Language</span>
+                </div>
+                <p class="skill-desc">Application logic, scripting, and structured problem-solving.</p>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-badge-dot" aria-hidden="true"></span>
+                  <span class="skill-name">C</span>
+                  <span class="skill-tag">Language</span>
+                </div>
+                <p class="skill-desc">Procedural programming, pointers, and algorithmic fundamentals.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Category 2: Core Subjects -->
+          <article class="skill-category glass-card reveal">
+            <div class="category-header">
+              <div class="category-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Core Subjects</h3>
+                <p class="category-note">Computer science foundations</p>
+              </div>
+            </div>
+
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-badge-dot" aria-hidden="true"></span>
+                  <span class="skill-name">Data Structures</span>
+                  <span class="skill-tag">Core CS</span>
+                </div>
+                <p class="skill-desc">Lists, stacks, queues, trees, searching, and sorting techniques.</p>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-badge-dot" aria-hidden="true"></span>
+                  <span class="skill-name">Operating Systems</span>
+                  <span class="skill-tag">Core CS</span>
+                </div>
+                <p class="skill-desc">Process management, CPU scheduling, memory, and file systems.</p>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-badge-dot" aria-hidden="true"></span>
+                  <span class="skill-name">Database Management Systems</span>
+                  <span class="skill-tag">Core CS</span>
+                </div>
+                <p class="skill-desc">ER modeling, relational schema design, normalization, and ACID concepts.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Category 3: Other Skills -->
+          <article class="skill-category glass-card reveal">
+            <div class="category-header">
+              <div class="category-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Other Skills</h3>
+                <p class="category-note">Web &amp; database tools</p>
+              </div>
+            </div>
+
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-badge-dot" aria-hidden="true"></span>
+                  <span class="skill-name">HTML</span>
+                  <span class="skill-tag">Web</span>
+                </div>
+                <p class="skill-desc">Semantic markup and accessible page structure.</p>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-badge-dot" aria-hidden="true"></span>
+                  <span class="skill-name">CSS</span>
+                  <span class="skill-tag">Web</span>
+                </div>
+                <p class="skill-desc">Responsive layouts with Flexbox, Grid, and modern styling.</p>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-badge-dot" aria-hidden="true"></span>
+                  <span class="skill-name">JavaScript</span>
+                  <span class="skill-tag">Web</span>
+                </div>
+                <p class="skill-desc">Client-side interactivity, validation, and DOM manipulation.</p>
+              </div>
+
+              <div class="skill-item">
+                <div class="skill-item-top">
+                  <span class="skill-badge-dot" aria-hidden="true"></span>
+                  <span class="skill-name">SQL</span>
+                  <span class="skill-tag">Database</span>
+                </div>
+                <p class="skill-desc">Queries, joins, aggregations, and CRUD database operations.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Work</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">
+            Practical applications focused on structured data management and everyday usability.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Smart Vehicle Care Assistant -->
+          <article class="project-card glass-card reveal">
+            <div class="project-media">
+              <!-- Replace with screenshot when available -->
+              <img
+                src="assets/images/project-vehicle.svg"
+                alt="Smart Vehicle Care Assistant application preview"
+                loading="lazy"
+                width="640"
+                height="380"
+              />
+              <span class="project-badge">Featured Project</span>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Smart Vehicle Care Assistant</h3>
+              <p class="project-description">
+                A vehicle management application designed to help owners organize essential vehicle records,
+                monitor ongoing expenses, and stay ahead of scheduled maintenance.
+              </p>
+
+              <ul class="project-features">
+                <li>Vehicle information management</li>
+                <li>Service history tracking</li>
+                <li>Fuel expense tracking</li>
+                <li>Maintenance reminders</li>
+                <li>Vehicle health monitoring</li>
+              </ul>
+
+              <!-- Edit technology tags below to match your exact implementation -->
+              <div class="tech-tags" aria-label="Technologies used">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">SQL</span>
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+
+              <!-- GitHub links to centralized profile (append /repo-name when published); Live Demo stays placeholder until deployed -->
+              <div class="project-actions">
+                <a
+                  href="https://github.com/elsathomas3248"
+                  class="btn btn-outline btn-sm has-tooltip"
+                  data-social-key="github"
+                  data-tooltip="View GitHub Profile"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"></path>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+
+                <a
+                  href="#demo-placeholder-vehicle"
+                  class="btn btn-primary btn-sm"
+                  data-placeholder-link="Live Demo (Smart Vehicle Care Assistant)"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Digital Nexus – E-commerce Database System -->
+          <article class="project-card glass-card reveal">
+            <div class="project-media">
+              <!-- Replace with screenshot when available -->
+              <img
+                src="assets/images/project-ecommerce.svg"
+                alt="Digital Nexus E-commerce Database System preview"
+                loading="lazy"
+                width="640"
+                height="380"
+              />
+              <span class="project-badge">Database Project</span>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Digital Nexus – E-commerce Database System</h3>
+              <p class="project-description">
+                An e-commerce database management system engineered to model core retail entities cleanly
+                and perform reliable transactional CRUD operations across store records.
+              </p>
+
+              <ul class="project-features">
+                <li>E-commerce database management</li>
+                <li>Customer, product, category, and order management</li>
+                <li>Database operations and CRUD functionality</li>
+              </ul>
+
+              <!-- Edit technology tags below to match your exact implementation -->
+              <div class="tech-tags" aria-label="Technologies used">
+                <span class="tech-tag">SQL</span>
+                <span class="tech-tag">DBMS</span>
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+              </div>
+
+              <!-- GitHub links to centralized profile (append /repo-name when published); Live Demo stays placeholder until deployed -->
+              <div class="project-actions">
+                <a
+                  href="https://github.com/elsathomas3248"
+                  class="btn btn-outline btn-sm has-tooltip"
+                  data-social-key="github"
+                  data-tooltip="View GitHub Profile"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"></path>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+
+                <a
+                  href="#demo-placeholder-nexus"
+                  class="btn btn-primary btn-sm"
+                  data-placeholder-link="Live Demo (Digital Nexus)"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  <span>Live Demo</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Projects Social Link Bar -->
+        <div class="projects-social-bar glass-card reveal">
+          <div class="projects-social-text">
+            <h3>Explore More Code &amp; Updates</h3>
+            <p>Browse my repositories on GitHub or follow my professional updates on LinkedIn.</p>
+          </div>
+          <div class="projects-social-links">
+            <a
+              href="https://github.com/elsathomas3248"
+              class="btn btn-outline btn-sm has-tooltip"
+              data-social-key="github"
+              data-tooltip="Explore repositories on GitHub"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"></path>
+              </svg>
+              <span>GitHub Profile</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/elsa-thomas-a6037b337"
+              class="btn btn-secondary btn-sm has-tooltip"
+              data-social-key="linkedin"
+              data-tooltip="Connect on LinkedIn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path>
+              </svg>
+              <span>LinkedIn Profile</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION SECTION ==================== -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Academic Background</span>
+          <h2 class="section-title">Education</h2>
+          <p class="section-subtitle">
+            Academic qualifications and foundational coursework in Information Technology.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Primary B.Tech Entry -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-top">
+                <!-- Edit your exact study period below (e.g., 2023 – 2027) -->
+                <span class="timeline-period">20XX – 20XX (Edit Study Period)</span>
+                <span class="timeline-status">Pursuing</span>
+              </div>
+              <h3 class="timeline-title">B.Tech in Information Technology</h3>
+              <p class="timeline-institution">Vishwajyoti College of Engineering and Technology</p>
+              <p class="timeline-desc">
+                Focusing on core computing disciplines including Data Structures, Operating Systems,
+                Database Management Systems, programming in Python and C, and web application development.
+              </p>
+            </div>
+          </article>
+
+          <!-- Editable Earlier Education Entry -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-top">
+                <!-- Replace with your actual completion years -->
+                <span class="timeline-period">[Start Year – End Year]</span>
+                <span class="timeline-status muted-badge">Editable</span>
+              </div>
+              <h3 class="timeline-title">[Higher Secondary / Class XII — Edit Qualification]</h3>
+              <p class="timeline-institution">[School / Institution Name]</p>
+              <p class="timeline-desc">
+                [Optional: Add your stream (e.g., Science / Computer Science), board name, or academic highlights.]
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERNSHIP / EXPERIENCE SECTION ==================== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Professional Readiness</span>
+          <h2 class="section-title">Internship &amp; Experience</h2>
+          <p class="section-subtitle">
+            Editable template for internships, industrial training, or technical volunteer roles.
+          </p>
+        </div>
+
+        <div class="experience-grid">
+          <!-- Editable Experience Card 1 -->
+          <article class="experience-card glass-card reveal">
+            <div class="experience-header">
+              <div>
+                <span class="experience-badge">Editable Placeholder</span>
+                <h3 class="experience-role">[Internship Role — e.g., Software Development Intern]</h3>
+                <p class="experience-company">[Company / Organization Name]</p>
+              </div>
+              <span class="experience-duration">[Month Year – Month Year]</span>
+            </div>
+
+            <ul class="experience-list">
+              <li>[Responsibility 1: Describe a feature, module, or database task you worked on.]</li>
+              <li>[Responsibility 2: Mention programming languages, SQL queries, or tools applied.]</li>
+              <li>[Responsibility 3: Highlight testing, debugging, or team collaboration outcomes.]</li>
+            </ul>
+          </article>
+
+          <!-- Recruiter / Internship Callout Card -->
+          <aside class="opportunity-card glass-card reveal">
+            <div class="opportunity-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+            </div>
+            <h3>Seeking Internship Opportunities</h3>
+            <p>
+              Motivated B.Tech Information Technology student eager to contribute to software development,
+              database systems, and web engineering teams while learning industry best practices.
+            </p>
+            <a href="#contact" class="btn btn-primary btn-sm">
+              <span>Connect With Me</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CERTIFICATIONS & ACHIEVEMENTS SECTION ==================== -->
+    <section class="section section-alt" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Credentials</span>
+          <h2 class="section-title">Certifications &amp; Achievements</h2>
+          <p class="section-subtitle">
+            Editable cards for verified courses, technical workshops, and academic milestones.
+          </p>
+        </div>
+
+        <div class="cert-grid">
+          <!-- Editable Certificate Card 1 -->
+          <article class="cert-card glass-card reveal">
+            <div class="cert-top">
+              <span class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="6"></circle>
+                  <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"></path>
+                </svg>
+              </span>
+              <span class="cert-date">[Month Year]</span>
+            </div>
+            <h3 class="cert-title">[Certificate Title 1]</h3>
+            <p class="cert-org">[Issuing Organization]</p>
+            <p class="cert-note">[Add a short note on the skills or topic covered in this certification.]</p>
+            <a
+              href="#certificate-placeholder-1"
+              class="cert-link"
+              data-placeholder-link="Certificate 1 Link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>View Certificate</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </a>
+          </article>
+
+          <!-- Editable Certificate Card 2 -->
+          <article class="cert-card glass-card reveal">
+            <div class="cert-top">
+              <span class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="6"></circle>
+                  <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"></path>
+                </svg>
+              </span>
+              <span class="cert-date">[Month Year]</span>
+            </div>
+            <h3 class="cert-title">[Certificate Title 2]</h3>
+            <p class="cert-org">[Issuing Organization]</p>
+            <p class="cert-note">[Add a short note on the skills or topic covered in this certification.]</p>
+            <a
+              href="#certificate-placeholder-2"
+              class="cert-link"
+              data-placeholder-link="Certificate 2 Link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>View Certificate</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </a>
+          </article>
+
+          <!-- Editable Certificate / Achievement Card 3 -->
+          <article class="cert-card glass-card reveal">
+            <div class="cert-top">
+              <span class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+              </span>
+              <span class="cert-date">[Month Year]</span>
+            </div>
+            <h3 class="cert-title">[Achievement / Workshop Title]</h3>
+            <p class="cert-org">[Event / Organization]</p>
+            <p class="cert-note">[Describe a hackathon, coding competition, workshop, or academic recognition.]</p>
+            <a
+              href="#certificate-placeholder-3"
+              class="cert-link"
+              data-placeholder-link="Achievement / Certificate 3 Link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>View Certificate</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONNECT WITH ME SECTION ==================== -->
+    <section class="section" id="connect">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Social Profiles</span>
+          <h2 class="section-title">Connect With Me</h2>
+          <p class="section-subtitle">
+            Explore my code, connect professionally, or reach out directly by email.
+          </p>
+        </div>
+
+        <div class="connect-grid">
+          <!-- GitHub Card -->
+          <a
+            href="https://github.com/elsathomas3248"
+            class="connect-card glass-card reveal has-tooltip"
+            data-social-key="github"
+            data-tooltip="Open GitHub in new tab"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="connect-icon connect-icon-github" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"></path>
+              </svg>
+            </div>
+            <div class="connect-body">
+              <h3>GitHub</h3>
+              <p class="connect-handle" data-social-handle>github.com/elsathomas3248</p>
+              <span class="connect-cta">View Repositories &rarr;</span>
+            </div>
+          </a>
+
+          <!-- LinkedIn Card -->
+          <a
+            href="https://www.linkedin.com/in/elsa-thomas-a6037b337"
+            class="connect-card glass-card reveal has-tooltip"
+            data-social-key="linkedin"
+            data-tooltip="Open LinkedIn in new tab"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="connect-icon connect-icon-linkedin" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path>
+              </svg>
+            </div>
+            <div class="connect-body">
+              <h3>LinkedIn</h3>
+              <p class="connect-handle" data-social-handle>linkedin.com/in/elsa-thomas-a6037b337</p>
+              <span class="connect-cta">Connect Professionally &rarr;</span>
+            </div>
+          </a>
+
+          <!-- Email Card -->
+          <a
+            href="mailto:elsathomas3248@gmail.com"
+            class="connect-card glass-card reveal has-tooltip"
+            data-social-key="email"
+            data-tooltip="Open default email app"
+          >
+            <div class="connect-icon connect-icon-email" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </div>
+            <div class="connect-body">
+              <h3>Email</h3>
+              <p class="connect-handle" data-social-handle>elsathomas3248@gmail.com</p>
+              <span class="connect-cta">Send an Email &rarr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Contact</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">
+            Interested in discussing internships, projects, or collaboration? Reach out via the links or form below.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Contact Details & Social Profiles -->
+          <div class="contact-info reveal">
+            <div class="contact-card glass-card">
+              <h3>Contact Information</h3>
+              <p class="contact-intro">
+                Connect directly via email, GitHub, or LinkedIn, or send a message using the form.
+              </p>
+
+              <div class="contact-links">
+                <!-- Email -->
+                <div class="contact-item">
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
+                  </div>
+                  <div class="contact-item-text">
+                    <span class="contact-label">Email</span>
+                    <a
+                      href="mailto:elsathomas3248@gmail.com"
+                      class="contact-value"
+                      id="email-link"
+                      data-social-key="email"
+                      data-social-handle
+                    >
+                      elsathomas3248@gmail.com
+                    </a>
+                  </div>
+                  <button
+                    type="button"
+                    class="copy-btn"
+                    id="copy-email-btn"
+                    data-copy="elsathomas3248@gmail.com"
+                    aria-label="Copy email address"
+                    title="Copy email address"
+                  >
+                    Copy
+                  </button>
+                </div>
+
+                <!-- GitHub -->
+                <div class="contact-item">
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"></path>
+                    </svg>
+                  </div>
+                  <div class="contact-item-text">
+                    <span class="contact-label">GitHub</span>
+                    <a
+                      href="https://github.com/elsathomas3248"
+                      class="contact-value"
+                      data-social-key="github"
+                      data-social-handle
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      github.com/elsathomas3248
+                    </a>
+                  </div>
+                </div>
+
+                <!-- LinkedIn -->
+                <div class="contact-item">
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path>
+                    </svg>
+                  </div>
+                  <div class="contact-item-text">
+                    <span class="contact-label">LinkedIn</span>
+                    <a
+                      href="https://www.linkedin.com/in/elsa-thomas-a6037b337"
+                      class="contact-value"
+                      data-social-key="linkedin"
+                      data-social-handle
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      linkedin.com/in/elsa-thomas-a6037b337
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Institution -->
+                <div class="contact-item">
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </div>
+                  <div class="contact-item-text">
+                    <span class="contact-label">Institution</span>
+                    <span class="contact-value">Vishwajyoti College of Engineering and Technology</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form with Client-Side Validation -->
+          <div class="contact-form-wrapper glass-card reveal">
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Your Name</label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    placeholder="e.g., Rahul Nair"
+                    autocomplete="name"
+                    required
+                  />
+                  <span class="error-message" id="error-name" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email">Email Address</label>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    placeholder="e.g., name@example.com"
+                    autocomplete="email"
+                    required
+                  />
+                  <span class="error-message" id="error-email" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject</label>
+                <input
+                  type="text"
+                  id="contact-subject"
+                  name="subject"
+                  placeholder="Internship inquiry, project collaboration, etc."
+                  required
+                />
+                <span class="error-message" id="error-subject" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  placeholder="Write your message here..."
+                  required
+                ></textarea>
+                <span class="error-message" id="error-message" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                <span>Validate &amp; Submit Message</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+
+              <!-- Form Status Output (Visible after validation) -->
+              <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="nav-brand">
+            <span class="brand-badge" aria-hidden="true">ET</span>
+            <span class="brand-name">Elsa Thomas</span>
+          </a>
+          <p class="footer-tagline">
+            B.Tech Information Technology Student passionate about software development and practical solutions.
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer Navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#experience">Experience</a>
+          <a href="#certifications">Certifications</a>
+          <a href="#connect">Connect</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <!-- Social Media Icons (Synced from SOCIAL_CONFIG in js/script.js) -->
+        <div class="footer-socials" aria-label="Social Links">
+          <a
+            href="https://github.com/elsathomas3248"
+            class="social-icon has-tooltip"
+            data-social-key="github"
+            data-tooltip="Visit GitHub Profile"
+            aria-label="GitHub Profile"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"></path>
+            </svg>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/elsa-thomas-a6037b337"
+            class="social-icon has-tooltip"
+            data-social-key="linkedin"
+            data-tooltip="Connect on LinkedIn"
+            aria-label="LinkedIn Profile"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path>
+            </svg>
+          </a>
+
+          <a
+            href="mailto:elsathomas3248@gmail.com"
+            class="social-icon has-tooltip"
+            data-social-key="email"
+            data-tooltip="Send Email"
+            aria-label="Send Email"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year"></span> Elsa Thomas. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"></path>
+    </svg>
+  </button>
+
+  <!-- Toast Notification Region -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Main JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
+
